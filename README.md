@@ -103,20 +103,25 @@ Li, C., Zhang, J. & Cheng, C. TimiGP: An R package to depict the tumor microenvi
 We greatly welcome contributions to TimiGP. Please submit a pull request if you have any ideas (e.g., new modules and functions) or bug fixes. We also welcome any issues you encounter while using TimiGP.
 
 ## Installation
- 1. Install [the `devtools` package](https://github.com/r-lib/devtools) from CRAN.
- 2. Run `devtools::install_github("CSkylarL/TimiGP")`.
- 
- Follow the below code:
-```R
-# Install devtools from CRAN.
-install.packages("devtools")
 
-# Install TimiGP from GitHub.
-devtools::install_github("CSkylarL/TimiGP")
+1. Install the `remotes` package from CRAN.
+2. Run `remotes::install_github("CSkylarL/TimiGP")`.
+
+Follow the below code:
+
+```r
+# Install remotes from CRAN (if not already installed)
+if (!requireNamespace("remotes", quietly = TRUE)) {
+  install.packages("remotes")
+}
+
+# Install TimiGP from GitHub
+remotes::install_github("CSkylarL/TimiGP")
 
 # Load the package
 library(TimiGP)
 ```
+
 ## Function
 Here is a summary of the functions in the package:
 | Step                                                               | Function                                                        |
